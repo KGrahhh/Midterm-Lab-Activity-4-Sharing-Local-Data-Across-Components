@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2b5876, #4e4376);
+  color: #000;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 2.8rem;
+  color: #000;
+  font-weight: bold;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 2.2rem;
+  color: #000;
+  font-weight: bold;
+}
+
+.table-section {
+  margin: 20px auto 50px;
+  width: 95%;
+  max-width: 1200px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead th {
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  color: #000;
+  padding: 12px 10px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  border-bottom: 2px solid #000;
+}
+
+tbody td {
+  padding: 10px;
+  font-size: 0.95rem;
+  color: #000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+tbody tr:nth-child(odd) {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+td.text-end {
+  text-align: right;
+  font-weight: bold;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  thead th,
+  tbody td {
+    font-size: 0.85rem;
+    padding: 8px 6px;
+  }
+}
